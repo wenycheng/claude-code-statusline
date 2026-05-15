@@ -1,6 +1,20 @@
 #!/usr/bin/env bash
 # Claude Code Status Line Script
 # Reads JSON context from stdin and outputs a formatted status line.
+#
+# Installation:
+#   cp statusline.sh ~/.claude/statusline.sh
+#   chmod +x ~/.claude/statusline.sh
+#
+# Then add to ~/.claude/settings.json:
+#   {
+#     "statusLine": {
+#       "type": "command",
+#       "command": "bash \"$HOME/.claude/statusline.sh\""
+#     }
+#   }
+#
+# See README.md for full documentation.
 
 input=$(cat)
 
